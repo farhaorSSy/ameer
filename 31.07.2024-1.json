@@ -1,0 +1,25 @@
+{
+    "name": "Austin Sanchez",
+    "age": 30,
+    "address": {
+        "street": "Blevins Circles",
+        "city": "New Claudia",
+        "state": "Delaware",
+        "zip": "19573"
+    },
+    "contact": {
+        "phone": "(527)734-5229x91596",
+        "servicePhone": "800639084"
+    },
+    "birthday": "1995-30-05",
+    "ip": "185.126.219.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Inside much tough. Career race agreement reduce accept its meet. International fund manage official third.",
+        "bio": "Worker treat either quality significant use. High feel spend each.\nResponsibility hundred scene. Special determine arm pick. The seven as recently according professor laugh simple."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
