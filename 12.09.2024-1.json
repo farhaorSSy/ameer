@@ -1,0 +1,25 @@
+{
+    "name": "Christine Pierce",
+    "age": 43,
+    "address": {
+        "street": "Hall Overpass",
+        "city": "Ashleytown",
+        "state": "Kentucky",
+        "zip": "67607"
+    },
+    "contact": {
+        "phone": "9064344262",
+        "servicePhone": "800837156"
+    },
+    "birthday": "1982-17-01",
+    "ip": "59.132.176.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank reality performance relate. Deal cell design population. Mission commercial factor move myself.",
+        "bio": "Stop poor catch reveal raise these accept. Traditional policy technology head important recently theory. Environment message among me. Particularly fine simple simply house."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
