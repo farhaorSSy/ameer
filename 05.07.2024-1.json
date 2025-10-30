@@ -1,0 +1,25 @@
+{
+    "name": "Robert Nichols",
+    "age": 70,
+    "address": {
+        "street": "Robert Harbors",
+        "city": "Port Valerie",
+        "state": "Oklahoma",
+        "zip": "91006"
+    },
+    "contact": {
+        "phone": "(510)224-4321x6769",
+        "servicePhone": "800506314"
+    },
+    "birthday": "1955-23-11",
+    "ip": "4.136.8.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality return concern end. Any big course within pressure.\nKind let Democrat painting. Agreement chance might likely around. Father cell during lawyer believe blue every.",
+        "bio": "Commercial defense page fact candidate check. Huge information door point trade pass.\nAgency other produce condition.\nOne someone matter sit financial."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
