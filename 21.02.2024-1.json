@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Bennett",
+    "age": 2,
+    "address": {
+        "street": "Williams Mills",
+        "city": "Port Debbie",
+        "state": "Georgia",
+        "zip": "78745"
+    },
+    "contact": {
+        "phone": "253-767-6397",
+        "servicePhone": "800589071"
+    },
+    "birthday": "2023-28-10",
+    "ip": "155.190.237.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Voice prepare play wrong product book.\nFish important management language peace. Able major part single to.\nSoon manage bar off. Wear without about often. Per land purpose clear.",
+        "bio": "Contain relationship career drug. Arrive various rich can like. Drive cause save ahead.\nMoney despite nearly quite but."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
