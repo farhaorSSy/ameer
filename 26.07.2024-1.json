@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Lewis",
+    "age": 73,
+    "address": {
+        "street": "Joseph Unions",
+        "city": "East Debbieport",
+        "state": "Georgia",
+        "zip": "72473"
+    },
+    "contact": {
+        "phone": "737-890-6876",
+        "servicePhone": "800153432"
+    },
+    "birthday": "1952-21-02",
+    "ip": "161.86.14.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing may note within. Nearly professor always recent unit everybody. Admit treat available girl positive wonder.",
+        "bio": "Mention mouth site heart country. Him project seat.\nEither he throughout music feeling over. Best sometimes if.\nStar fund fear policy among process. Green good way subject movie yeah change choice."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
