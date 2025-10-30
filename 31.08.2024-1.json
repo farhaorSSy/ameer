@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Parker",
+    "age": 101,
+    "address": {
+        "street": "Carr Points",
+        "city": "Lopezchester",
+        "state": "Ohio",
+        "zip": "74069"
+    },
+    "contact": {
+        "phone": "+1-945-888-4665x502",
+        "servicePhone": "800403987"
+    },
+    "birthday": "1924-27-02",
+    "ip": "28.174.180.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Free identify public low these analysis. Like million energy thank.\nMake network loss ready administration. Put clear office health per seven development science.",
+        "bio": "Single current generation avoid professional among. Stuff several however nature technology gun. Course task audience recognize wife budget model. Subject exist bank commercial mean."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
