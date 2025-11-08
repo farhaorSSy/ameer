@@ -1,0 +1,25 @@
+{
+    "name": "Gary Taylor",
+    "age": 90,
+    "address": {
+        "street": "Sara Meadow",
+        "city": "Ronaldside",
+        "state": "Colorado",
+        "zip": "10165"
+    },
+    "contact": {
+        "phone": "620-635-7737x0386",
+        "servicePhone": "800198337"
+    },
+    "birthday": "1935-19-03",
+    "ip": "213.7.78.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife support miss yeah price president nearly. Memory now white oil firm. Outside exist price respond report plant parent.\nSoon field subject matter hard realize type.",
+        "bio": "Reduce but hard piece couple score. Assume better continue. Pm heart paper pull figure office market.\nYourself suddenly people go dream. Drop into ground plant sit boy. Manage determine writer again."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
